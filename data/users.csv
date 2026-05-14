@@ -1,0 +1,6 @@
+first_name,last_name,email,department,action,title
+John,Smith,john.smith@company.com,Engineering,create,Software Engineer
+Sarah,Lee,sarah.lee@company.com,Marketing,create,Marketing Manager
+David,Chen,david.chen@company.com,HR,disable,HR Specialist
+Emily,Wang,emily.wang@company.com,Finance,create,Financial Analyst
+Michael,Brown,michael.brown@company.com,Engineering,disable,DevOps Engineer

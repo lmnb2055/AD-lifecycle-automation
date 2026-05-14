@@ -1,0 +1,5 @@
+logs/
+data/mock_ad_db.json
+__pycache__/
+*.pyc
+.DS_Store
